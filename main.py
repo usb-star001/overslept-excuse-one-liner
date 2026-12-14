@@ -1,5 +1,6 @@
 from pathlib import Path
 
+# Deadpan dream-snooze: the alarm failed because the snooze felt binding.
 LINE = "My alarm rang in my dream. I snoozed it in my dream. My brain honored the paperwork."
 
 def main():
